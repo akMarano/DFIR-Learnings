@@ -1,11 +1,11 @@
-# Volatility 3 Cheatsheet (CTF Edition)
+#Memory Analysis
 
-> Tested against: `Volatility 3 Framework 2.28.2`
-> Memory forensics = analyzing a **RAM dump** to see what a computer was doing at the moment it was captured: running programs, network connections, typed commands, passwords, open files, malware, and more.
+Memory forensics is analyzing a **RAM dump** to see what a computer was doing at the moment it was captured: running programs, network connections, typed commands, passwords, open files, malware, and more.
 
+Using `Volatility 3 Framework 2.28.2
 ---
 
-## 0. TL;DR - The 60-Second Version
+## 0. Quick Guide
 
 ```bash
 # 1. What OS is this dump?

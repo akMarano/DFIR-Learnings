@@ -1,8 +1,9 @@
-#Memory Analysis
+# Memory Analysis
 
 Memory forensics is analyzing a **RAM dump** to see what a computer was doing at the moment it was captured: running programs, network connections, typed commands, passwords, open files, malware, and more.
 
-Using `Volatility 3 Framework 2.28.2
+Using Volatility 3 Framework 2.28.2
+
 ---
 
 ## 0. Quick Guide
